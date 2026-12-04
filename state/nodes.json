@@ -12,13 +12,13 @@
     "last_posted": 0
   },
   "github": {
-    "runs": 94,
+    "runs": 95,
     "total_built": 0,
     "total_posted": 0,
-    "last_run_utc": "2026-12-04T02:52:18+00:00",
-    "state": "running",
-    "last_result": "running",
-    "last_note": "night upload 0 2 * * *",
+    "last_run_utc": "2026-12-04T02:52:21+00:00",
+    "state": "success",
+    "last_result": "success",
+    "last_note": "schedule",
     "host": "ip-10-0-141-13",
     "last_built": 0,
     "last_posted": 0
