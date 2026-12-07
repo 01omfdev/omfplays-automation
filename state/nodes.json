@@ -15,11 +15,11 @@
     "runs": 108,
     "total_built": 0,
     "total_posted": 0,
-    "last_run_utc": "2026-12-07T03:07:06+00:00",
-    "state": "success",
-    "last_result": "success",
-    "last_note": "schedule",
-    "host": "ip-10-0-133-6",
+    "last_run_utc": "2026-12-07T03:55:26+00:00",
+    "state": "running",
+    "last_result": "running",
+    "last_note": "night upload 0 23 * * *",
+    "host": "ip-10-0-136-88",
     "last_built": 0,
     "last_posted": 0
   }
